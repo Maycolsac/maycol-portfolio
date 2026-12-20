@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1331" viewBox="0 0 750 1331" fill="none">
+  <defs>
+    <linearGradient id="frame" x1="120" y1="80" x2="650" y2="1240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A8A59E"/>
+      <stop offset=".12" stop-color="#25282B"/>
+      <stop offset=".5" stop-color="#686B6D"/>
+      <stop offset=".9" stop-color="#25282B"/>
+      <stop offset="1" stop-color="#AAA8A1"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="160" y1="120" x2="600" y2="1220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101B2A"/>
+      <stop offset="1" stop-color="#0B1522"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="170" y1="280" x2="590" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B293B"/>
+      <stop offset="1" stop-color="#172538"/>
+    </linearGradient>
+    <linearGradient id="button" x1="170" y1="660" x2="585" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D3C43"/>
+      <stop offset="1" stop-color="#0C303B"/>
+    </linearGradient>
+    <linearGradient id="speak" x1="170" y1="950" x2="585" y2="1025" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24D6C1"/>
+      <stop offset="1" stop-color="#36D6C4"/>
+    </linearGradient>
+    <filter id="shadow" x="45" y="25" width="660" height="1280" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="375" cy="1190" rx="250" ry="55" fill="#000" opacity=".45" filter="url(#shadow)"/>
+  <rect x="101" y="67" width="548" height="1196" rx="94" fill="#030506" stroke="url(#frame)" stroke-width="8"/>
+  <rect x="118" y="85" width="514" height="1160" rx="78" fill="url(#screen)" stroke="#24282D" stroke-width="3"/>
+
+  <rect x="298" y="101" width="156" height="50" rx="25" fill="#020304"/>
+  <circle cx="425" cy="126" r="6" fill="#111A2F" stroke="#1D2B4D" stroke-width="4"/>
+  <text x="166" y="137" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="26" font-weight="700">9:41</text>
+  <g fill="#F8FAFC">
+    <rect x="490" y="125" width="6" height="13" rx="2"/><rect x="500" y="120" width="6" height="18" rx="2"/><rect x="510" y="115" width="6" height="23" rx="2"/>
+    <path d="M531 120c13-13 34-13 47 0l-4 5c-11-10-28-10-39 0l-4-5Zm8 8c8-8 22-8 30 0l-4 5c-6-5-16-5-22 0l-4-5Zm8 8c4-4 10-4 14 0l-7 8-7-8Z"/>
+    <rect x="592" y="115" width="39" height="21" rx="5" stroke="#F8FAFC" stroke-width="2" fill="none"/><rect x="634" y="121" width="4" height="9" rx="2"/><rect x="596" y="119" width="28" height="13" rx="3"/>
+  </g>
+
+  <path d="m181 208-13 13 13 13" stroke="#28D7C2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="375" y="229" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="31" font-weight="700" text-anchor="middle">Morse → Voz</text>
+
+  <rect x="151" y="277" width="448" height="300" rx="30" fill="url(#panel)"/>
+  <text x="181" y="325" fill="#B9C6D5" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1.2">MENSAJE</text>
+  <text x="181" y="408" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="31" font-weight="600">•••</text>
+  <path d="M181 450h387" stroke="#445164" stroke-width="1"/>
+  <text x="181" y="491" fill="#B9C6D5" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1.2">MORSE</text>
+  <text x="181" y="533" fill="#2DD6C3" font-family="Arial,sans-serif" font-size="24" font-weight="700">· —</text>
+
+  <rect x="151" y="649" width="218" height="178" rx="29" fill="url(#button)" stroke="#20D7C4" stroke-width="3"/>
+  <rect x="383" y="649" width="216" height="178" rx="29" fill="url(#button)" stroke="#20D7C4" stroke-width="3"/>
+  <circle cx="260" cy="710" r="17" fill="#2BD5C2"/>
+  <path d="M479 710h47" stroke="#2BD5C2" stroke-width="11"/>
+  <text x="260" y="780" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">Punto</text>
+  <text x="491" y="780" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">Raya</text>
+
+  <rect x="151" y="848" width="139" height="75" rx="20" fill="#1B293B"/>
+  <rect x="305" y="848" width="140" height="75" rx="20" fill="#1B293B"/>
+  <rect x="460" y="848" width="139" height="75" rx="20" fill="#1B293B"/>
+  <text x="220" y="894" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Letra ↵</text>
+  <text x="375" y="894" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Espacio</text>
+  <path d="M493 877h22l14 13-14 13h-22l-9-13 9-13Z" stroke="#F4F7FB" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m499 885 11 11m0-11-11 11" stroke="#F4F7FB" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="151" y="953" width="448" height="86" rx="24" fill="url(#speak)"/>
+  <path d="m319 981 20 14-20 14v-28Z" fill="#06201F"/>
+  <text x="383" y="1007" fill="#06201F" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">Hablar</text>
+  <text x="375" y="1091" fill="#B8C7D4" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Limpiar</text>
+  <rect x="285" y="1216" width="180" height="7" rx="3.5" fill="#626B78" opacity=".75"/>
+</svg>

@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --aura-primary: #a1a1aa;
+  --aura-secondary: #71717a;
+  --aura-glow: rgba(161, 161, 170, 0.16);
+  --aura-secondary-glow: rgba(113, 113, 122, 0.12);
+  --aura-surface-tint: rgba(255, 255, 255, 0.04);
+  --aura-border-accent: rgba(255, 255, 255, 0.14);
+}
+
+@layer base {
+  html {
+    background-color: #09090b;
+    color: #e4e4e7;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #09090b;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #09090b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #3f3f46;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #52525b;
+  }
+}
+
+/* Textura sutil de puntos neutros */
+.bg-halftone {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1.25px);
+  background-size: 20px 20px;
+}
+
+.bg-halftone-dense {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0.9px, transparent 1.1px);
+  background-size: 14px 14px;
+}
+
+/* Rejilla técnica minimalista */
+.bg-anime-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Líneas sutiles reactivas al scroll */
+.bg-speed-lines {
+  background-image: repeating-linear-gradient(
+    -75deg,
+    transparent 0px,
+    transparent 34px,
+    rgba(255, 255, 255, 0.025) 34px,
+    rgba(255, 255, 255, 0.025) 35px
+  );
+}
+
+/* Cortes geométricos sutiles */
+.clip-anime-corner {
+  border-radius: 1.25rem;
+}
+
+.clip-anime-button {
+  border-radius: 0.75rem;
+}
+
+/* Hover sobrio y formal sin exceso de color */
+.chromatic-hover {
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.chromatic-hover:hover {
+  color: #ffffff;
+}
+
+.chromatic-box-hover {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.chromatic-box-hover:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.85);
+}
+
+/* Glassmorphism oscuro neutro */
+.anime-glass {
+  background: rgba(17, 17, 20, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
