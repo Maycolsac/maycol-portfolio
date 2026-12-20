@@ -1,4 +1,4 @@
-# Maycol Sacari — Portafolio 3D Interactivo (Estética Anime)
+# Maycol Sacari — Portafolio 3D Interactivo
 
 Portafolio personal de **Maycol Sacari** (Estudiante de Ingeniería de Software), construido con **React + Vite + Tailwind CSS + Framer Motion + Spline 3D**, optimizado para desplegarse gratis en **GitHub Pages**.
 
